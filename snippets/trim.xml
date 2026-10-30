@@ -45,5 +45,20 @@
   <remove-project path="packages/apps/TvFeedbackConsent" />
   <remove-project path="packages/apps/TvSettings" />
   <remove-project path="packages/apps/TvSystemUI" />
-  <remove-project path="packages/services/Car" />
+  <!-- CLO ships this repo at vendor/codeaurora/commonsys/telephony. -->
+  <remove-project path="vendor/codeaurora/telephony" />
+  <!-- Lineage apps and hardware/qcom-caf/common replace these. -->
+  <remove-project path="packages/apps/Calendar" />
+  <remove-project path="packages/apps/DevCamera" />
+  <remove-project path="packages/apps/Gallery" />
+  <remove-project path="packages/apps/LegacyCamera" />
+  <remove-project path="packages/apps/Protips" />
+  <remove-project path="packages/apps/SpareParts" />
+  <remove-project path="vendor/codeaurora/commonsys/packages/apps/Dialer" />
+  <remove-project path="vendor/codeaurora/commonsys/packages/apps/Mms" />
+  <remove-project path="vendor/codeaurora/commonsys/packages/apps/SnapdragonDeskClock" />
+  <remove-project path="vendor/codeaurora/commonsys/packages/apps/SnapdragonMusic" />
+  <remove-project path="vendor/codeaurora/commonsys/packages/apps/SoundRecorder" />
+  <!-- LOS builds without CTS; cts/libs/json clashes with device/xiaomi/onyx/jsonlib. -->
+  <remove-project path="cts" />
 </manifest>

@@ -14,6 +14,8 @@
   <project name="LineageOS/android_device_google_atv" path="device/google/atv" groups="broadcom_pdk,device,generic_fs,pdk" remote="lineage" />
   <remove-project path="device/google_car" />
   <project name="LineageOS/android_device_google_car" path="device/google_car" groups="device,pdk" remote="lineage" />
+  <remove-project path="external/tinycompress" />
+  <project name="LineageOS/android_external_tinycompress" path="external/tinycompress" groups="pdk" remote="lineage" />
   <remove-project path="external/avb" />
   <project name="LineageOS/android_external_avb" path="external/avb" groups="pdk" remote="lineage" />
   <remove-project path="external/dng_sdk" />
