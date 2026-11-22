@@ -91,7 +91,6 @@
   <remove-project path="system/memory/libdmabufheap" />
   <project name="LineageOS/android_system_memory_libdmabufheap" path="system/memory/libdmabufheap" groups="pdk" remote="lineage" />
   <project name="LineageOS/android_bootable_deprecated-ota" path="bootable/deprecated-ota" groups="pdk-arsp-ag-sot,pdk-arsp-common,pdk-cw" remote="lineage" />
-  <project name="LineageOS/android_device_lineage_sepolicy" path="device/lineage/sepolicy" remote="lineage" />
   <project name="LineageOS/android_device_qcom_sepolicy" path="device/qcom/sepolicy-legacy-um" revision="lineage-24.0-legacy-um" groups="qcom,sdm660" remote="lineage" />
   <project name="LineageOS/android_device_qcom_sepolicy_vndr" path="device/qcom/sepolicy_vndr/legacy-um" revision="lineage-24.0-legacy-um" groups="lahaina,qcom" remote="lineage" />
   <project name="LineageOS/android_device_qcom_sepolicy_vndr" path="device/qcom/sepolicy_vndr/sm8750" revision="lineage-24.0-caf-sm8750" groups="pakala-vendor,qcom" remote="lineage" />
@@ -146,30 +145,8 @@
   <project name="LineageOS/android_hardware_qcom_thermal" path="hardware/qcom-caf/thermal-legacy-um" revision="lineage-24.0-legacy-um" groups="lanai-vendor,qcom" remote="lineage" />
   <project name="LineageOS/android_hardware_qcom_wlan" path="hardware/qcom-caf/wlan" revision="lineage-24.0-caf" groups="kaanapali-wlan,qcom" remote="lineage" />
   <project name="LineageOS/android_hardware_qcom_wlan" path="hardware/qcom/wlan" remote="lineage" groups="pdk-qcom,qcom,qcom_wlan" />
-  <project name="LineageOS/android_lineage-sdk" path="lineage-sdk" remote="lineage" />
-  <project name="LineageOS/android_packages_apps_Aperture" path="packages/apps/Aperture" remote="lineage" />
-  <project name="LineageOS/android_packages_apps_AudioFX" path="packages/apps/AudioFX" remote="lineage" />
-  <project name="LineageOS/android_packages_apps_Backgrounds" path="packages/apps/Backgrounds" remote="lineage" />
-  <project name="LineageOS/android_packages_apps_Camelot" path="packages/apps/Camelot" remote="lineage" />
-  <project name="LineageOS/android_packages_apps_Catapult" path="packages/apps/Catapult" remote="lineage" />
-  <project name="LineageOS/android_packages_apps_Etar" path="packages/apps/Etar" remote="lineage" />
   <project name="LineageOS/android_packages_apps_EuiccPolicy" path="packages/apps/EuiccPolicy" remote="lineage" />
-  <project name="LineageOS/android_packages_apps_ExactCalculator" path="packages/apps/ExactCalculator" remote="lineage" />
   <project name="LineageOS/android_packages_apps_FMRadio" path="packages/apps/FMRadio" remote="lineage" />
-  <project name="LineageOS/android_packages_apps_FlipFlap" path="packages/apps/FlipFlap" remote="lineage" />
-  <project name="LineageOS/android_packages_apps_Glimpse" path="packages/apps/Glimpse" remote="lineage" />
-  <project name="LineageOS/android_packages_apps_Jelly" path="packages/apps/Jelly" remote="lineage" />
-  <project name="LineageOS/android_packages_apps_LineageCustomizer" path="packages/apps/LineageCustomizer" remote="lineage" />
-  <project name="LineageOS/android_packages_apps_LineageParts" path="packages/apps/LineageParts" remote="lineage" />
-  <project name="LineageOS/android_packages_apps_Profiles" path="packages/apps/Profiles" remote="lineage" />
-  <project name="LineageOS/android_packages_apps_Recorder" path="packages/apps/Recorder" remote="lineage" />
-  <project name="LineageOS/android_packages_apps_Seedvault" path="packages/apps/Seedvault" remote="lineage" />
-  <project name="LineageOS/android_packages_apps_SetupWizard" path="packages/apps/SetupWizard" remote="lineage" />
-  <project name="LineageOS/android_packages_apps_SimpleDeviceConfig" path="packages/apps/SimpleDeviceConfig" remote="lineage" />
-  <project name="LineageOS/android_packages_apps_SimpleSettingsConfig" path="packages/apps/SimpleSettingsConfig" remote="lineage" />
-  <project name="LineageOS/android_packages_apps_Twelve" path="packages/apps/Twelve" remote="lineage" />
-  <project name="LineageOS/android_packages_apps_Updater" path="packages/apps/Updater" remote="lineage" />
-  <project name="LineageOS/android_packages_overlays_Lineage" path="packages/overlays/Lineage" remote="lineage" />
   <project name="LineageOS/android_packages_resources_devicesettings" path="packages/resources/devicesettings" remote="lineage" />
   <project name="LineageOS/android_prebuilts_extract-tools" path="prebuilts/extract-tools" clone-depth="1" remote="lineage" />
   <project name="LineageOS/android_prebuilts_tools-lineage" path="prebuilts/tools-lineage" clone-depth="1" remote="lineage" />
