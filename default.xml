@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <!-- clo.xml is the CLO QSSI manifest, unmodified; bump it by replacing the
-       file. Every Yasvara change lives in snippets/. -->
-  <include name="clo.xml" />
+  <!-- aosp.xml is the AOSP Android 17 QPR2 manifest, unmodified; clo.xml is
+       retained for yasvara-17.0 rollback reference. Every Yasvara change lives
+       in snippets/. -->
+  <include name="aosp.xml" />
   <include name="snippets/lineage.xml" />
   <include name="snippets/yasvara.xml" />
   <include name="snippets/trim.xml" />
