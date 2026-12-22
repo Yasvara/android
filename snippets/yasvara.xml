@@ -8,22 +8,32 @@
   <project path="art" name="android_art" remote="yasvara" groups="pdk" />
   <remove-project path="bionic" />
   <project path="bionic" name="android_bionic" remote="yasvara" groups="pdk" />
+  <remove-project path="build/blueprint" />
+  <project path="build/blueprint" name="android_build_blueprint" remote="yasvara" groups="pdk,tradefed" />
   <remove-project path="build/make" />
   <project path="build/make" name="android_build_make" remote="yasvara" groups="pdk,sysui-studio" />
   <remove-project path="build/release" />
   <project path="build/release" name="android_build_release" remote="yasvara" groups="pdk,tradefed,sysui-studio" />
   <remove-project path="build/soong" />
   <project path="build/soong" name="android_build_soong" remote="yasvara" groups="pdk,tradefed,sysui-studio" />
+  <remove-project path="device/qcom/sepolicy_vndr/sm8750" />
+  <project path="device/qcom/sepolicy_vndr/sm8750" name="android_device_qcom_sepolicy_vndr_sm8750" remote="yasvara" revision="yasvara-17.0" groups="pakala-vendor,qcom" />
+  <remove-project path="external/brotli" />
+  <project path="external/brotli" name="android_external_brotli" remote="yasvara" groups="pdk" />
   <remove-project path="external/dtc" />
   <project path="external/dtc" name="android_external_dtc" remote="yasvara" groups="pdk" />
   <remove-project path="external/f2fs-tools" />
   <project path="external/f2fs-tools" name="android_external_f2fs-tools" remote="yasvara" groups="pdk" />
   <remove-project path="external/freetype" />
   <project path="external/freetype" name="android_external_freetype" remote="yasvara" groups="pdk" />
+  <remove-project path="external/kotlinc" />
+  <project path="external/kotlinc" name="android_external_kotlinc" remote="yasvara" groups="pdk" />
   <remove-project path="external/rust/android-crates-io" />
   <project path="external/rust/android-crates-io" name="android_external_rust_android-crates-io" remote="yasvara" groups="pdk" />
   <remove-project path="external/scudo" />
   <project path="external/scudo" name="android_external_scudo" remote="yasvara" groups="pdk" />
+  <remove-project path="external/selinux" />
+  <project path="external/selinux" name="android_external_selinux" remote="yasvara" groups="pdk" />
   <remove-project path="external/setupcompat" />
   <project path="external/setupcompat" name="android_external_setupcompat" remote="yasvara" groups="pdk,sysui-studio" />
   <remove-project path="external/skia" />
@@ -40,6 +50,8 @@
   <project path="frameworks/base" name="android_frameworks_base" remote="yasvara" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
   <remove-project path="frameworks/libs/systemui" />
   <project path="frameworks/libs/systemui" name="android_frameworks_libs_systemui" remote="yasvara" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
+  <remove-project path="frameworks/minikin" />
+  <project path="frameworks/minikin" name="android_frameworks_minikin" remote="yasvara" groups="pdk-cw-fs,pdk-fs" />
   <remove-project path="frameworks/native" />
   <project path="frameworks/native" name="android_frameworks_native" remote="yasvara" groups="pdk,sysui-studio" />
   <remove-project path="frameworks/opt/telephony" />
@@ -52,6 +64,8 @@
   <project path="hardware/libhardware" name="android_hardware_libhardware" remote="yasvara" groups="pdk" />
   <remove-project path="hardware/lineage/compat" />
   <project path="hardware/lineage/compat" name="android_hardware_lineage_compat" remote="yasvara" />
+  <remove-project path="hardware/nxp/nfc" />
+  <project path="hardware/nxp/nfc" name="android_hardware_nxp_nfc" remote="yasvara" groups="pdk" />
   <remove-project path="hardware/qcom-caf/sm8750/audio/agm" />
   <project path="hardware/qcom-caf/sm8750/audio/agm" name="android_hardware_qcom-caf_sm8750_audio_agm" remote="yasvara" groups="pakala-audio,qcom" />
   <remove-project path="hardware/qcom-caf/sm8750/audio/pal" />
@@ -92,6 +106,8 @@
   <project path="packages/modules/Permission" name="android_packages_modules_Permission" remote="yasvara" groups="pdk-cw-fs,pdk-fs" />
   <remove-project path="packages/modules/RemoteKeyProvisioning" />
   <project path="packages/modules/RemoteKeyProvisioning" name="android_packages_modules_RemoteKeyProvisioning" remote="yasvara" groups="pdk-cw-fs,pdk-fs" />
+  <remove-project path="packages/modules/StatsD" />
+  <project path="packages/modules/StatsD" name="android_packages_modules_StatsD" remote="yasvara" groups="pdk-cw-fs,pdk-fs" />
   <remove-project path="packages/modules/Telephony" />
   <project path="packages/modules/Telephony" name="android_packages_modules_Telephony" remote="yasvara" groups="pdk-cw-fs,pdk-fs" />
   <remove-project path="packages/modules/Uwb" />
@@ -118,16 +134,28 @@
   <project path="packages/services/Telecomm" name="android_packages_services_Telecomm" remote="yasvara" groups="pdk-cw-fs,pdk-fs" />
   <remove-project path="packages/services/Telephony" />
   <project path="packages/services/Telephony" name="android_packages_services_Telephony" remote="yasvara" groups="pdk-cw-fs,pdk-fs" />
+  <remove-project path="prebuilts/r8" />
+  <project path="prebuilts/r8" name="android_prebuilts_r8" remote="yasvara" groups="pdk,sysui-studio" />
+  <remove-project path="system/apex" />
+  <project path="system/apex" name="android_system_apex" remote="yasvara" groups="pdk" />
   <remove-project path="system/bpf" />
   <project path="system/bpf" name="android_system_bpf" remote="yasvara" groups="pdk" />
   <remove-project path="system/chre" />
   <project path="system/chre" name="android_system_chre" remote="yasvara" groups="pdk" />
+  <remove-project path="system/connectivity/wificond" />
+  <project path="system/connectivity/wificond" name="android_system_connectivity_wificond" remote="yasvara" groups="pdk" />
   <remove-project path="system/core" />
   <project path="system/core" name="android_system_core" remote="yasvara" groups="pdk" />
   <remove-project path="system/extras" />
   <project path="system/extras" name="android_system_extras" remote="yasvara" groups="pdk" />
   <remove-project path="system/fs/fs_mgr" />
   <project path="system/fs/fs_mgr" name="android_system_fs_fs_mgr" remote="yasvara" groups="pdk" />
+  <remove-project path="system/gsid" />
+  <project path="system/gsid" name="android_system_gsid" remote="yasvara" groups="pdk" />
+  <remove-project path="system/hardware/interfaces" />
+  <project path="system/hardware/interfaces" name="android_system_hardware_interfaces" remote="yasvara" groups="pdk,sysui-studio" />
+  <remove-project path="system/hwservicemanager" />
+  <project path="system/hwservicemanager" name="android_system_hwservicemanager" remote="yasvara" groups="pdk" />
   <remove-project path="system/libufdt" />
   <project path="system/libufdt" name="android_system_libufdt" remote="yasvara" groups="pdk" />
   <remove-project path="system/libziparchive" />
@@ -150,6 +178,8 @@
   <project path="system/security" name="android_system_security" remote="yasvara" groups="pdk" />
   <remove-project path="system/sepolicy" />
   <project path="system/sepolicy" name="android_system_sepolicy" remote="yasvara" groups="pdk" />
+  <remove-project path="system/server_configurable_flags" />
+  <project path="system/server_configurable_flags" name="android_system_server_configurable_flags" remote="yasvara" groups="pdk" />
   <remove-project path="system/update_engine" />
   <project path="system/update_engine" name="android_system_update_engine" remote="yasvara" groups="pdk" />
   <remove-project path="system/vold" />
